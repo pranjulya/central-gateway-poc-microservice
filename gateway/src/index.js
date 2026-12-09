@@ -14,8 +14,8 @@ const startedAt = new Date();
 const app = express();
 app.disable('x-powered-by');
 
-app.use(express.json({ limit: '1mb' }));
 app.use(requestId());
+app.use(express.json({ limit: '1mb' }));
 
 const authMiddleware = buildAuthMiddleware();
 
