@@ -22,8 +22,8 @@ seed([
 const app = express();
 app.disable('x-powered-by');
 
-app.use(express.json({ limit: '1mb' }));
 app.use(requestIdMiddleware());
+app.use(express.json({ limit: '1mb' }));
 
 app.get('/healthz', (req, res) => {
   res.json({
